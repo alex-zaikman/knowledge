@@ -15,4 +15,4 @@ jobs:
     permissions:
       contents: read
       actions: write
-    uses: alex-zaikman/agent-knowledge-base/.github/workflows/knowledge-index.yml@v0.4.0
+    uses: alex-zaikman/agent-knowledge-base/.github/workflows/knowledge-index.yml@v0.4.1
