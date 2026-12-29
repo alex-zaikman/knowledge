@@ -1,6 +1,6 @@
 # knowledge
 
-Approved plans and decisions for personal coding projects.
+Approved decisions for personal coding projects.
 
 This is me using my own knowledge base: I dogfood
 [agent-knowledge-base](https://github.com/alex-zaikman/agent-knowledge-base)
