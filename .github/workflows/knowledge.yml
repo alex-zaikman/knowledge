@@ -27,11 +27,11 @@ jobs:
       - name: Verify the merge against the protected base
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
-        run: uvx --no-config --from "agent-knowledge-base==0.5.0" agent-knowledge-base verify-approvals --base "$BASE"
+        run: uvx --no-config --from "takdiff==0.6.0" takdiff verify-approvals --base "$BASE"
 
   index:
     if: github.event_name != 'pull_request'
     permissions:
       contents: read
       actions: write
-    uses: alex-zaikman/agent-knowledge-base/.github/workflows/knowledge-index.yml@v0.5.0
+    uses: alex-zaikman/takdiff/.github/workflows/knowledge-index.yml@v0.6.0
